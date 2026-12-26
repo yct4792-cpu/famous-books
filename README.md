@@ -4,7 +4,11 @@ A web page with 1,244 famous books from around the world, in English and Chinese
 
 ## Open it
 
-Download the files and open `index.html` in a browser. There is nothing to install.
+Go to https://yct4792-cpu.github.io/famous-books/
+
+To install it as an app on an iPhone, open that address in Safari, tap **Share**, then **Add to Home Screen**. On Android or a computer, open it in Chrome and choose **Install**. Open the app once while online; after that it also works offline, apart from links to other websites.
+
+You can also download the files and open `index.html` in a browser.
 
 ## The files
 
@@ -14,12 +18,16 @@ Download the files and open `index.html` in a browser. There is nothing to insta
 | `style.css` | How it looks: colours, type, layout, light and dark mode |
 | `books.js` | The list of books. Each line is one book |
 | `app.js` | What it does: fills the page with books, draws the charts, runs the search and the pop-up |
+| `manifest.webmanifest` | The app's name, colours and icons |
+| `sw.js` | Keeps a copy on the device so the app opens offline |
+| `icons/` | The app icon in each size |
+| `fonts.css`, `fonts/` | The two typefaces, Figtree and Literata, with their licences |
 
 ## Add a book
 
 1. Open `books.js` and copy any line in the list.
 2. Change the title, author, year and description. The notes at the top of the file explain each short name.
-3. Save, then refresh the page. The shelf, charts and counts update by themselves.
+3. Save, then refresh the page. The shelf, charts and counts update by themselves. The installed app shows a change the second time it is opened online.
 
 If the book's country or language is new, add it to `COUNTRIES` or `LANGUAGES` at the end of the same file.
 

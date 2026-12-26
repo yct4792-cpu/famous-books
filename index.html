@@ -4,11 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Famous books of the world</title>
-<meta name="claude:search" content="A colourful reference app of more than 1,200 famous books from around the world, in English or Chinese, with fixed tabs for fiction, philosophy, science, history, religion, poetry, economics, psychology, children's books and modern Chinese and English books. It opens on a cobalt bookshelf of titled spines, with a chart of topics by era, bars by region, a searchable list with filters, and a timeline of illustrated covers. Tapping a book opens a pop-up card with its author, year, summary, influence and links to free copies, videos, articles and reviews, like a world literature reading list.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Literata:opsz,wght@7..72,600;7..72,700&display=swap" rel="stylesheet">
+<meta name="description" content="A colourful reference app of more than 1,200 famous books from around the world, in English or Chinese, with fixed tabs for fiction, philosophy, science, history, religion, poetry, economics, psychology, children's books and modern Chinese and English books. It opens on a cobalt bookshelf of titled spines, with a chart of topics by era, bars by region, a searchable list with filters, and a timeline of illustrated covers. Tapping a book opens a pop-up card with its author, year, summary, influence and links to free copies, videos, articles and reviews, like a world literature reading list.">
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="style.css">
+<!-- what a phone needs to install the page as an app -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Famous Books">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14151d" media="(prefers-color-scheme: dark)">
 </head>
 <body>
 
@@ -37,5 +44,6 @@
 
 <script src="books.js"></script>
 <script src="app.js"></script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
 </body>
 </html>
