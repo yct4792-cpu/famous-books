@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Famous books of the world</title>
+<meta name="claude:search" content="A colourful reference app of more than 1,200 famous books from around the world, in English or Chinese, with fixed tabs for fiction, philosophy, science, history, religion, poetry, economics, psychology, children's books and modern Chinese and English books. It opens on a cobalt bookshelf of titled spines, with a chart of topics by era, bars by region, a searchable list with filters, and a timeline of illustrated covers. Tapping a book opens a pop-up card with its author, year, summary, influence and links to free copies, videos, articles and reviews, like a world literature reading list.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Literata:opsz,wght@7..72,600;7..72,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="top">
+    <h1 id="h1">Famous books of the world</h1>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="l-en" aria-pressed="true">EN</button>
+      <button id="l-zh" aria-pressed="false" lang="zh-Hans">中文</button>
+    </div>
+  </div>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Topics"></div>
+</header>
+
+<main id="main"></main>
+
+<dialog id="dlg" class="k" aria-labelledby="m-title">
+  <div class="mh"><svg aria-hidden="true"><use id="m-art"/></svg><div id="m-tp"></div><h2 id="m-title" tabindex="-1" autofocus></h2><div id="m-sub"></div><button class="x" id="m-x" aria-label="Close"></button></div>
+  <div class="mb" id="m-body"></div>
+  <div class="mf"><button id="m-prev"></button><span id="m-pos"></span><button id="m-next"></button></div>
+</dialog>
+<div id="tip" hidden></div>
+
+<!-- one drawing per topic, reused on covers, tab openings and pop-ups -->
+<svg id="art" width="0" height="0" style="position:absolute" aria-hidden="true"></svg>
+
+<script src="books.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
