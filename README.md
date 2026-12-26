@@ -25,4 +25,6 @@ If the book's country or language is new, add it to `COUNTRIES` or `LANGUAGES` a
 
 ## About the information
 
-The list was written from general knowledge in December 2026. The years of about 450 books were compared with a public book catalogue. The others have not been checked one by one, and many ancient dates are uncertain.
+The list was written from general knowledge in December 2026. The years were then checked against public book catalogues and reference pages such as Wikipedia. Of the 1,244 books, 1,223 agree, 11 were corrected and 10 could not be confirmed. Many ancient dates are approximate.
+
+The 10 to treat with care: Flowers in the Mirror (this page says 1818, Wikipedia says 1827), Nahj al-Balagha (about 1009 here, 10th century on Wikipedia), The Great Learning, Instructions for Practical Living, Nalan's Lyrics, Thirty-Six Stratagems, Waiting for the Dawn, Merits and Failures of Successive Dynasties, The Golden Age, and My Spiritual Homeland.

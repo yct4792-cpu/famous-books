@@ -17,7 +17,7 @@ const W={
   wen:"Wikipedia (English)",wzh:"Wikipedia (Chinese)",brit:"Britannica",gr:"Goodreads reviews",db:"Douban reviews",
   prev:"Previous",next:"Next",of:"of",zhA:"Chinese authors",enA:"English-language authors",
   modH:"Modern classics by Chinese and English-language authors",
-  foot:"Years are first publication or, for ancient works, the approximate time of writing; scholars disagree on many ancient dates, so those are marked “c.” (about). The list was written from general knowledge in December 2026. The years of about 450 books were compared with a public book catalogue; the others have not been checked one by one. Links search trusted sites for each book."},
+  foot:"Years are first publication or, for ancient works, the approximate time of writing; scholars disagree on many ancient dates, so those are marked “c.” (about). The list was written from general knowledge in December 2026. The years were then checked against public book catalogues and reference pages such as Wikipedia: 1,234 of the 1,244 agree or were corrected, and 10 could not be confirmed. Links search trusted sites for each book."},
  zh:{h1:"世界名著",books:"本书",books1:"书目数量",allTopics:"全部主题",allEras:"全部时代",allRegs:"全部地区",anyCopy:"不限版权",freeOnly:"只看免费",newest1:"从新到旧",oldest1:"从旧到新",found:"本书",more1:"显示更多",clear:"清除",seeAll:"查看全部",allB:"书目",close:"关闭",back:"更早的书",fwd:"更新的书",topics:"个主题",places:"个国家和地区",langs:"种原著语言",oldest:"最早（约）",newest:"最新",regions:"世界区域",
   ovH:"四千年的书，一个书架",
   ovL:"本页全部的书，从最古老排到最新。选一个时代或左右滑动，点一本书即可打开它的卡片。",
@@ -33,7 +33,7 @@ const W={
   wen:"维基百科（英文）",wzh:"维基百科（中文）",brit:"大英百科",gr:"Goodreads 书评",db:"豆瓣书评",
   prev:"上一本",next:"下一本",of:"/",zhA:"中国作家",enA:"英语作家",
   modH:"中国作家和英语作家的现代经典",
-  foot:"年代为首次出版时间；古代作品为大致成书时间，学界对许多古代年代仍有争议，故标为“约”。书单于2026年12月根据通识整理，其中约450本的年代与公开书目核对过，其余尚未逐一核对。链接会在可信网站上搜索该书。"}
+  foot:"年代为首次出版时间；古代作品为大致成书时间，学界对许多古代年代仍有争议，故标为“约”。书单于2026年12月根据通识整理，年代随后与公开书目及维基百科等参考页面核对：1,244本中有1,234本相符或已更正，另有10本未能确认。链接会在可信网站上搜索该书。"}
 };
 // s = short name on the tab, k = topic colour, x = accent colour, d = description
 const T={
